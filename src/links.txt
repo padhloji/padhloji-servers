@@ -1,0 +1,7 @@
+# One link per line. Lines starting with # are ignored.
+# Plain URL  -> auto-named "Server 1", "Server 2", ...
+# Custom name -> Name | url
+padhloji.netlify.app
+random.com
+x.com
+instagram.com
